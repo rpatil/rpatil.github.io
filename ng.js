@@ -40,7 +40,7 @@ angular.module("profileApp", [])
         "shortDescription": "Leading engineering and product teams across major revenue markets. Managing loan platforms with 90%+ customer adoption. Driving product development, process improvement, and cross-functional delivery to enhance customer experience.",
         "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxbknNNgn_mcXmNfnz6HRxwTBsdJifLNQHi1j24rPViXFRUMlZDt34kejHI-yL_u0fwReZLN-a0STYdIPrHi76PRKuNMO_k5tjsMipJkcW13UDeHWWe3HfME7usg36ngoX9-TmFqDjt0uhF0t1EENDxF_rJ_7zj2v9bmtDype7l_fNRTobv2nY-pUpGmUI/s1600/yabx-logo.jpeg",
         "work": [
-          "Collaborated across 4 geographies (Uganda, Tanzania, Zambia, Malawi), scaling monthly disbursals from $0.5M to $7.9M in ~1.5 years.",
+          "Collaborated across 4 geographies (Uganda, Tanzania, Zambia), scaling monthly disbursals from $0.5M to $7.9M in ~2.5 years.",
           "Set up and automated daily wallet top-up and auto-debit tracking, enabling proactive monitoring of loan repayment performance.",
           "Improved overall auto-debit efficiency from 56% to 90% through automation and performance insights for product and telco partners.",
           "Built and automated an end-to-end transactional reconciliation process to support customer experience, audits, and billing.",
